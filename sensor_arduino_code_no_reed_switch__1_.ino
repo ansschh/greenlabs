@@ -9,7 +9,7 @@
 
 // ================== INFLUXDB CONFIG ==================
 // Change ALL of these to match your InfluxDB setup
-#define INFLUX_HOST   "https://us-east-1-1.aws.cloud2.influxdata.com/"     // InfluxDB server IP or hostname
+#define INFLUX_HOST   "us-east-1-1.aws.cloud2.influxdata.com"     // InfluxDB server IP or hostname
 #define INFLUX_PORT   443                // InfluxDB HTTP port (default 8086)
 #define INFLUX_ORG    "GreenLabs"          // InfluxDB org
 #define INFLUX_BUCKET "FUME_HOOD"       // InfluxDB bucket
@@ -29,14 +29,14 @@ const int echoPin   = 8;   // Ultrasonic echo
 
 // ================== LOGIC STATE ==================
 unsigned long motionLastDetectedTime = 0;
-const unsigned long delayTime = 5000; // ms; use 300000 for real 5 min
+const unsigned long delayTime = 1000; // ms; use 300000 for real 5 min
 bool motionDetected = false;
 unsigned long openTime = 0;
 bool sashOpen = false;
 
 // Height publish timing
 unsigned long lastHeightPublishTime = 0;
-const unsigned long heightPublishInterval = 30000; // 30 s
+const unsigned long heightPublishInterval = 5000; // 5 s
 
 // Buzzer aggregate publish timing (still used locally; not sent to Adafruit now)
 unsigned long lastBuzzerPublishCheckTime = 0;
